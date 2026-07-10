@@ -25,11 +25,9 @@ I'm a student in 3rd year of Software Engineering at IFRI, Benin
 ## Badges
 <div align="center">
     <a href="http://www.github.com/Ulr9561">
-        <img src="https://github-readme-stats.vercel.app/api?username=Ulr9561&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Ulr9561's GitHub stats" />
+        <img src="[https://github-readme-stats.vercel.app/api?username=Ulr9561&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true](https://github-stats-extended.vercel.app/api?username=Ulr9561&custom_title=Ulr9561's%20stats&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=github_dark)" alt="Ulr9561's GitHub stats" />
     </a>
-    <a href="http://www.github.com/Ulr9561">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ulr9561&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
-    </a>
+    <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Ulr9561&theme=dark" alt="GitHub Streak" /></a>
 </div>
 
 <div align="center">
