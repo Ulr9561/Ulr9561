@@ -1,8 +1,8 @@
 # Ulrich ADEGOKE
 
-**Computer Science student | Systems, DevOps & Infrastructure**
+**Computer Science student | Systems, DevOps & Infrastructure & Cloud**
 
-I'm a software engineering graduate and a Computer Science student at Université de Lille, France. My professional experience combines software development, Linux system administration, deployment automation, observability, and identity and access management.
+I'm a software engineering graduate and a Computer Science student at University of Lille, France. My professional experience combines software development, Linux system administration, deployment automation, observability, and identity and access management.
 
 ## Technical focus
 
@@ -14,8 +14,8 @@ I'm a software engineering graduate and a Computer Science student at Universit�
 
 ## Selected repositories
 
-- [Fastcpp](https://github.com/Ulr9561/Fastcpp) — C++ HTTP library project using CMake and vcpkg.
-- [Golang-Net-http](https://github.com/Ulr9561/Golang-Net-http) — Go HTTP API learning project with Docker configuration.
+- [Fastcpp](https://github.com/Ulr9561/Fastcpp) - C++ HTTP library project using CMake and vcpkg.
+- [Golang-Net-http](https://github.com/Ulr9561/Golang-Net-http) - Go HTTP API learning project with Docker configuration.
 
 ## Current learning
 
